@@ -232,11 +232,6 @@ func run() error {
 		logger.Error("unable to apply initdb content", "error", err)
 	}
 
-	err = datastore.MigrateDB(logger, db, healthServer)
-	if err != nil {
-		logger.Error("unable to apply migrate db", "error", err)
-	}
-
 	ps := datastore.New(logger, db, &apiv1.Project{})
 	pms := datastore.New(logger, db, &apiv1.ProjectMember{})
 	ts := datastore.New(logger, db, &apiv1.Tenant{})

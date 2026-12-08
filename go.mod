@@ -11,7 +11,6 @@ require (
 	github.com/jmoiron/sqlx v1.4.0
 	github.com/json-iterator/go v1.1.12
 	github.com/lib/pq v1.10.9
-	github.com/lopezator/migrator v0.3.1
 	github.com/metal-stack/metal-lib v0.23.4
 	github.com/metal-stack/security v0.9.4
 	github.com/metal-stack/v v1.0.3
